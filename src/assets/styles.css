@@ -1,0 +1,171 @@
+/* === Global Styles : ETNA Indigo Theme === */
+
+:root {
+  --etna-indigo: #3f51b5;
+  --etna-indigo-light: #5c6bc0;
+  --etna-black: #000000;
+  --etna-white: #ffffff;
+  --etna-gray: #e5e5e5;
+}
+
+/*   Structure générale et layout   */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family:
+    'Inter',
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  background-color: var(--etna-white);
+  color: var(--etna-black);
+  transition: background-color 0.3s ease;
+}
+
+/* conteneur principal pour gérer le footer */
+.app {
+  min-height: 100vh; /* toute la hauteur visible */
+  display: flex;
+  flex-direction: column;
+}
+
+main.container {
+  flex: 1; /* prend tout l’espace restant entre header et footer */
+}
+
+/* === Header specifique === */
+.site-header {
+  background: linear-gradient(135deg, var(--etna-black) 0%, var(--etna-indigo) 80%);
+  color: var(--etna-white);
+  padding: 2rem 1rem;
+  text-align: center;
+  border-bottom: 3px solid var(--etna-indigo-light);
+  box-shadow: 0 4px 10px rgba(63, 81, 181, 0.2);
+}
+
+.site-header h1 {
+  color: var(--etna-white);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.site-header .subtitle {
+  color: var(--etna-gray);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+/* === Footer specifique === */
+.site-footer {
+  background: linear-gradient(135deg, var(--etna-indigo) 0%, var(--etna-black) 90%);
+  color: var(--etna-white);
+  text-align: center;
+  padding: 1rem;
+  letter-spacing: 0.5px;
+  border-top: 2px solid var(--etna-indigo-light);
+  box-shadow: 0 -3px 8px rgba(63, 81, 181, 0.2);
+  margin-top: auto;
+  animation: fadeInUp 0.8s ease both;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--etna-gray);
+}
+
+/* === Animation d’apparition fluide du footer === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*   Conteneur central   */
+.container {
+  max-width: 800px;
+  max-height: auto;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: var(--etna-white);
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/*   Boutons */
+button {
+  background-color: var(--etna-indigo);
+  color: var(--etna-white);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    transform 0.1s ease;
+}
+
+button:hover {
+  background-color: var(--etna-indigo-light);
+  transform: translateY(-2px);
+}
+
+/*   Inputs & Selects*/
+input,
+select {
+  border: 1px solid var(--etna-gray);
+  border-radius: 8px;
+  padding: 0.6rem;
+  width: 95%;
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+/* Liste des tâches*/
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7rem 1rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 0.6rem;
+  border-left: 4px solid var(--etna-indigo);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.task:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(63, 81, 181, 0.15);
+}
+
+.task.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+  border-left: 4px solid var(--etna-gray);
+}
+
+/*   Sélecteur de statut   */
+.status-select {
+  width: auto;
+  margin-left: 1rem;
+}
