@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Task, Status } from '../composables/useTasks'
+import { Status, type Task } from '../composables/useTasks'
 
 defineProps<{
   tasks: Task[]
@@ -17,7 +17,7 @@ const emit = defineEmits<{
       v-for="task in tasks"
       :key="task.id"
       class="task"
-      :class="{ done: task.status === 'done' }"
+      :class="{ done: task.status === Status.DONE }"
     >
       <span>{{ task.title }}</span>
       <div>

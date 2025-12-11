@@ -1,63 +1,148 @@
 # 🧩 Code2Work - To-Do Manager
 
-A simple and elegant **To-Do Manager** built with **Vue 3 + TypeScript + Vite**, designed to help you organize your daily and alternance projects efficiently.  
-This lightweight app stores your tasks locally — no database needed — using the browser’s `localStorage`.
+**Léger gestionnaire de tâches dans le cadre d'apprentissage du module Vite.js avec du localStorage**
+
+Un gestionnaire de tâches simple et élégant construit avec **Vue 3 + TypeScript + Vite**, conçu pour vous aider à organiser vos projets quotidiens et d'alternance de manière efficace.
+Cette application légère stocke vos tâches localement — aucune base de données requise — en utilisant le `localStorage` du navigateur.
 
 ---
 
-## Project Description
+## 📋 Description du Projet
 
-The **Code2Work To-Do Manager** allows users to:
+Le **Code2Work To-Do Manager** permet aux utilisateurs de :
 
-- Add, update, and remove tasks easily.
-- Change task status ('To do', 'In progress', 'Done').
-- Persist tasks even after refreshing the page.
-- Enjoy a clean, modern interface styled with the **ETNA Indigo theme** (indigo, white, and black).
-
----
-
-## Technologies Used
-
-- **Vue 3** – Progressive JavaScript framework
-- **TypeScript** – Strongly typed JavaScript for better reliability
-- **Vite** – Next-generation frontend tooling
-- **ESLint** – Code quality and linting
-- **Prettier** – Automatic code formatting
-- **Vitest** – Unit testing
-- **localStorage API** – Lightweight client-side persistence
+- ✅ Ajouter, mettre à jour et supprimer des tâches facilement
+- 🔄 Changer le statut des tâches ('To do', 'In progress', 'Done')
+- 💾 Persister les tâches même après le rechargement de la page grâce au localStorage
+- 🎨 Profiter d'une interface propre et moderne stylisée avec le thème **ETNA Indigo** (indigo, blanc et noir)
+- 📱 Interface responsive adaptée à tous les appareils
 
 ---
 
-## Project Setup
+## 🛠️ Technologies Utilisées
 
-### 1 Install dependencies
+- **Vue 3** – Framework JavaScript progressif
+- **TypeScript** – JavaScript fortement typé pour une meilleure fiabilité
+- **Vite** – Outil de build de nouvelle génération
+- **ESLint** – Qualité et linting du code
+- **Prettier** – Formatage automatique du code
+- **Vitest** – Tests unitaires
+- **localStorage API** – Persistance légère côté client
+
+---
+
+## 🚀 Installation et Configuration
+
+### 1️⃣ Installer les dépendances
 
 ```bash
 npm install
 ```
 
-### 2 Start the development servcer using dev ou serve command
+### 2️⃣ Démarrer le serveur de développement
 
 ```bash
 npm run dev
 ```
 
-### 3 Nuild for production
+L'application sera accessible sur [http://localhost:5173/](http://localhost:5173/)
+
+### 3️⃣ Build pour la production
 
 ```bash
 npm run build
 ```
 
-### 4 Preview the production build
+### 4️⃣ Prévisualiser le build de production
 
 ```bash
 npm run preview
 ```
 
-## Author
+### 5️⃣ Lancer les tests
 
-Developed by Coulib_b as part of Etna Vue.js project.
+```bash
+npm run test
+```
 
-## License
+---
 
-This project is open source
+## 📦 Structure du Projet
+
+```
+src/
+├── components/
+│   ├── Header.vue          # En-tête de l'application
+│   ├── Footer.vue          # Pied de page
+│   ├── TaskForm.vue        # Formulaire d'ajout de tâches
+│   ├── TaskList.vue        # Liste des tâches
+│   └── TaskItem.vue        # Composant individuel de tâche
+├── composables/
+│   └── useTasks.ts         # Logique de gestion des tâches
+├── assets/
+│   └── styles.css          # Styles globaux
+├── App.vue                 # Composant racine
+└── main.ts                 # Point d'entrée de l'application
+```
+
+---
+
+## 🎯 Fonctionnalités Principales
+
+### Gestion des Tâches
+- **Ajout de tâches** : Formulaire simple avec validation
+- **Mise à jour du statut** : Trois états possibles (To do, In progress, Done)
+- **Suppression de tâches** : Bouton de suppression pour chaque tâche
+
+### Persistance des Données
+- Utilisation du **localStorage** pour sauvegarder automatiquement les tâches
+- Les données persistent même après fermeture du navigateur
+- Sauvegarde automatique à chaque modification
+
+### Interface Utilisateur
+- Design moderne et épuré
+- Thème ETNA Indigo
+- Interface responsive
+- Feedback visuel pour les actions utilisateur
+
+---
+
+## 🌐 Déploiement
+
+L'application est déployée sur **Vercel** :
+
+🔗 [Voir l'application en ligne](https://to-do-manager-nk2385qet-tenenans-projects.vercel.app)
+
+Pour déployer votre propre version :
+
+```bash
+npm install -g vercel
+npx vercel --prod
+```
+
+---
+
+## 👨‍💻 Auteur
+
+Développé par **Coulib_b** dans le cadre du projet Vue.js de l'ETNA.
+
+**Objectif pédagogique** : Apprentissage de Vite.js, Vue 3, TypeScript et gestion du localStorage.
+
+---
+
+## 📝 Apprentissages Clés
+
+Ce projet a permis de maîtriser :
+
+- ⚡ **Vite.js** : Configuration et optimisation d'un projet moderne
+- 🎭 **Vue 3 Composition API** : Utilisation des composables et de la réactivité
+- 📘 **TypeScript** : Typage fort pour une meilleure maintenabilité
+- 💾 **localStorage** : Persistance des données côté client
+- 🧩 **Architecture composants** : Découpage et réutilisabilité
+- 🎨 **CSS moderne** : Flexbox, Grid et design responsive
+
+---
+
+## 📄 Licence
+
+Ce projet est open source et disponible pour un usage éducatif.
